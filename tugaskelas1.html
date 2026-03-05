@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Kelas - 162023042</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 20px;">
+
+    <div style="border: 1px solid black; padding: 10px; text-align: center; margin-bottom: 20px;">
+        <h1>Tugas Kelas</h1>
+    </div>
+
+    <div style="display: flex; gap: 30px;">
+        <div id="page1" style="display: block;">
+            <div style="background-color: #FFB6C1; border: 2px solid black; padding: 15px; width: 350px;">
+                <div style="background-color: white; border: 2px solid #FF69B4; width: 80px; height: 80px; margin-bottom: 15px; overflow: hidden;">
+                    <img src="assets/septiaaaa.jpeg" alt="Foto Septia" width="80" height="80" style="object-fit: cover;">
+                </div>
+                
+                <div style="background-color: white; border: 1px solid black; padding: 20px; margin-bottom: 15px; min-height: 250px;">
+                    <h2 style="text-align: center; margin-bottom: 20px;">Data diri</h2>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 8px;">Nama : Septia Kamalia Puteri</li>
+                        <li style="margin-bottom: 8px;">NRP : 162023042</li>
+                        <li style="margin-bottom: 8px;">Program Studi : Sistem Informasi</li>
+                        <li style="margin-bottom: 8px;">Email : septia.kamalia@mhs.itenas.ac.id</li>
+                        <li style="margin-bottom: 8px;">Telepon : 0838628879888</li>
+                    </ul>
+                </div>
+
+                <button onclick="showPage2()" style="background-color: white; border: 1px solid black; padding: 5px 15px; cursor: pointer; display: block; margin: 0 auto;">Detail riwayat</button>
+            </div>
+        </div>
+
+        <div id="page2" style="display: none;">
+            <div style="background-color: #FFB6C1; border: 2px solid black; padding: 15px; width: 500px;">
+                <button onclick="showPage1()" style="background-color: white; border: 1px solid black; padding: 5px 15px; cursor: pointer; margin-bottom: 15px;">Back to Home</button>
+                
+                <div style="background-color: white; border: 1px solid black; padding: 20px; min-height: 350px;">
+                    <h2 style="text-align: center; margin-bottom: 30px;">List pengalaman</h2>
+                    <ul style="margin-left: 20px;">
+                        <li style="margin-bottom: 15px;">Staf Rumah Tangga Himpunan - Himpunan Sistem Informasi</li>
+                        <li style="margin-bottom: 15px;">Asisten Laboratorium Mata Kuliah Pemrograman Berorientasi Obyek</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div id="arrow" style="position: absolute; left: 420px; top: 250px; font-size: 24px;">→</div>
+    </div>
+
+    <script>
+        function showPage1() {
+            document.getElementById('page1').style.display = 'block';
+            document.getElementById('page2').style.display = 'none';
+            document.getElementById('arrow').style.display = 'block';
+        }
+
+        function showPage2() {
+            document.getElementById('page1').style.display = 'none';
+            document.getElementById('page2').style.display = 'block';
+            document.getElementById('arrow').style.display = 'none';
+        }
+    </script>
+
+</body>
+</html>
