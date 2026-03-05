@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Program Garis Hidup Tanggal Lahir</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Background: tiled logo itenas -->
+  <div class="bg-wrapper">
+    <div class="bg-tile"></div>
+  </div>
+
+  <!-- Center column -->
+  <div class="page-center">
+
+    <!-- Photo strip: 6 photos of itenas (3 col x 2 row) -->
+    <div class="photo-strip">
+      <img src="assets/foto itenas.jpg" alt="Itenas">
+      <img src="assets/foto itenas.jpg" alt="Itenas">
+      <img src="assets/foto itenas.jpg" alt="Itenas">
+      <img src="assets/foto itenas.jpg" alt="Itenas">
+      <img src="assets/foto itenas.jpg" alt="Itenas">
+      <img src="assets/foto itenas.jpg" alt="Itenas">
+    </div>
+
+    <!-- Main amber content area -->
+    <div class="main-content">
+
+      <!-- Content -->
+      <div class="content-area">
+
+        <h2 class="page-title">Program Garis Hidup Tanggal Lahir</h2>
+
+        <p class="desc">
+          Program ini merupakan program untuk mendeskripsikan karakter anda berdasarkan tanggal lahir yang kemudian hasilnya akan dikategorikan sebagai Garis Lahir 1 sampai 9.
+        </p>
+        <p class="desc">
+          Angka-angka dalam tanggal lahir Anda menyimpan banyak makna. Jumlahkan sampai menjadi satu angka, lalu lihat artinya? (misalnya Anda lahir tanggal 25 desember 1998, 25 + 12 + 1998 = 2 + 5 + 1 + 2 + 1 + 9 + 9 + 8 = 36 = 3 + 6 = 9)
+        </p>
+
+        <h3 class="section-title">Ayo Cari Tahu Kepribadian Kamu !</h3>
+
+        <hr class="divider">
+
+        <!-- Form -->
+        <div class="form-area">
+          <div class="form-row">
+            <label for="selTanggal">Masukkan Tanggal Lahir Anda</label>
+            <select id="selTanggal"></select>
+          </div>
+          <div class="form-row">
+            <label for="selBulan">Masukkan Bulan Lahir Anda</label>
+            <select id="selBulan">
+              <option value="1">Januari</option>
+              <option value="2">Februari</option>
+              <option value="3">Maret</option>
+              <option value="4">April</option>
+              <option value="5">Mei</option>
+              <option value="6">Juni</option>
+              <option value="7">Juli</option>
+              <option value="8">Agustus</option>
+              <option value="9">September</option>
+              <option value="10">Oktober</option>
+              <option value="11">November</option>
+              <option value="12">Desember</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="selTahun">Masukkan Tahun Lahir Anda</label>
+            <select id="selTahun"></select>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn-kirim" onclick="hitungGarisHidup()">kirim</button>
+          <button class="btn-reset" onclick="resetForm()">reset</button>
+        </div>
+
+        <hr class="divider">
+
+        <!-- Output -->
+        <h3 class="output-title">Output</h3>
+
+        <table class="output-table">
+          <tr>
+            <td class="out-label">Tanggal</td>
+            <td class="out-colon">:</td>
+            <td><input type="text" class="out-field" id="outTanggal" readonly></td>
+          </tr>
+          <tr>
+            <td class="out-label">Bulan</td>
+            <td class="out-colon">:</td>
+            <td><input type="text" class="out-field" id="outBulan" readonly></td>
+          </tr>
+          <tr>
+            <td class="out-label">Tahun</td>
+            <td class="out-colon">:</td>
+            <td><input type="text" class="out-field" id="outTahun" readonly></td>
+          </tr>
+          <tr>
+            <td class="out-label">Hasil 1</td>
+            <td class="out-colon">:</td>
+            <td><input type="text" class="out-field" id="outHasil1" readonly></td>
+          </tr>
+          <tr>
+            <td class="out-label">Hasil 2</td>
+            <td class="out-colon">:</td>
+            <td><input type="text" class="out-field" id="outHasil2" readonly></td>
+          </tr>
+          <tr>
+            <td class="out-label">Hasil Akhir</td>
+            <td class="out-colon">:</td>
+            <td><input type="text" class="out-field" id="outHasilAkhir" readonly></td>
+          </tr>
+        </table>
+
+        <hr class="divider">
+
+        <!-- Result Description -->
+        <div id="resultSection" style="display:none;">
+          <h3 class="result-headline" id="resultHeadline"></h3>
+          <div class="result-body" id="resultBody"></div>
+        </div>
+
+      </div><!-- end content-area -->
+    </div><!-- end main-content -->
+
+    <!-- Footer -->
+    <div class="footer">
+      <p>280224</p>
+      <p>Sistem Informasi | ITENAS 2024</p>
+    </div>
+
+  </div><!-- end page-center -->
+
+  <script src="js/script.js"></script>
+</body>
+</html>

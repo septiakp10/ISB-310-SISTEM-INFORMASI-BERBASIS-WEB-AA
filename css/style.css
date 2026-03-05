@@ -1,0 +1,223 @@
+/* ── Reset ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  background-color: #ffffff;
+  position: relative;
+  min-height: 100vh;
+}
+
+/* ── Tiled background (logo itenas.jpg) ── */
+.bg-wrapper {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+.bg-tile {
+  width: 100%;
+  height: 100%;
+  background-image: url('../assets/logo itenas.jpg');
+  background-repeat: repeat;
+  background-size: 150px 150px;
+}
+
+/* ── Page center column ── */
+.page-center {
+  position: relative;
+  z-index: 1;
+  width: 480px;
+  margin: 0 auto;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+}
+
+/* ── Photo strip: 6 photos 3x2 ── */
+.photo-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 90px);
+  width: 100%;
+  border: 2px solid #7a4010;
+  border-bottom: none;
+}
+
+.photo-strip img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── Main amber area ── */
+.main-content {
+  width: 100%;
+  background-color: #c8820a;
+  border: 2px solid #7a4010;
+  border-top: none;
+}
+
+/* ── Content area ── */
+.content-area {
+  padding: 14px 18px 20px;
+  background-color: #d49020;
+}
+
+/* ── Page title ── */
+.page-title {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 12px;
+}
+
+/* ── Descriptions ── */
+.desc {
+  font-size: 12px;
+  color: #000000;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+/* ── Section title ── */
+.section-title {
+  font-size: 14px;
+  font-weight: bold;
+  color: #000000;
+  margin: 14px 0 8px;
+}
+
+/* ── Divider ── */
+.divider {
+  border: none;
+  border-top: 1px solid #7a4010;
+  margin: 8px 0;
+}
+
+/* ── Form ── */
+.form-area {
+  margin: 10px 0;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.form-row label {
+  font-size: 12px;
+  color: #000000;
+  width: 190px;
+  flex-shrink: 0;
+}
+
+.form-row select {
+  font-size: 12px;
+  padding: 1px 2px;
+  border: 1px solid #555;
+  background-color: #ffffff;
+  min-width: 80px;
+}
+
+/* ── Buttons ── */
+.btn-row {
+  margin: 6px 0 10px;
+  display: flex;
+  gap: 4px;
+}
+
+.btn-kirim,
+.btn-reset {
+  font-size: 12px;
+  padding: 2px 8px;
+  border: 1px solid #555555;
+  background-color: #e0e0e0;
+  cursor: pointer;
+}
+
+.btn-kirim:hover,
+.btn-reset:hover {
+  background-color: #cccccc;
+}
+
+/* ── Output title ── */
+.output-title {
+  font-size: 14px;
+  font-weight: bold;
+  color: #000000;
+  margin: 10px 0 8px;
+}
+
+/* ── Output table ── */
+.output-table {
+  border-collapse: collapse;
+  margin-left: 10px;
+}
+
+.output-table tr {
+  height: 22px;
+}
+
+.out-label {
+  font-size: 12px;
+  color: #000000;
+  width: 75px;
+  padding-right: 2px;
+  vertical-align: middle;
+}
+
+.out-colon {
+  font-size: 12px;
+  color: #000000;
+  width: 14px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.out-field {
+  font-size: 12px;
+  width: 145px;
+  height: 18px;
+  padding: 1px 3px;
+  border: 1px solid #888888;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* ── Result description ── */
+.result-headline {
+  font-size: 16px;
+  font-weight: bold;
+  color: #000000;
+  text-align: center;
+  margin: 14px 0 12px;
+}
+
+.result-body {
+  font-size: 12px;
+  color: #000000;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.result-body p + p {
+  margin-top: 10px;
+}
+
+/* ── Footer ── */
+.footer {
+  background-color: #d49020;
+  border: 2px solid #7a4010;
+  border-top: 1px solid #7a4010;
+  text-align: center;
+  padding: 6px 0;
+  font-size: 11px;
+  color: #000000;
+}
